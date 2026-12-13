@@ -12,7 +12,7 @@ pipeline {
         // Stage 1: Build
         stage('Build') {
             steps {
-                echo 'Task: Compile the source code and package the application into deployable artefacts.'
+                echo 'Task: Compile the source code and package the application into deployable artefacts using a build automation tool.'
                 echo 'Tool: Apache Maven'
             }
         }
